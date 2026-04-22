@@ -2,6 +2,8 @@ import { router, type Href } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { Image, Pressable, StyleSheet, Text, View } from "react-native";
 
+// the login
+
 export default function StartScreen() {
   const ctaButtons = [
     {
